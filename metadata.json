@@ -1,0 +1,6 @@
+{
+  "name": "NeighbourNet",
+  "description": "Privacy-conscious neighbourhood communication and assistance app for residential communities in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
